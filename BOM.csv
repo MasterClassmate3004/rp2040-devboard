@@ -1,0 +1,24 @@
+Item,References,Quantity,Unit price (USD),Total (USD),Vendor,Vendor link,Notes
+1uF,"C1,C10",2,,,TBD,,Per-board component quantity; footprint Capacitor_SMD:C_0402_1005Metric; exact part and assembly availability to confirm
+0.1uF,"C2-C9,C11,C12,C17",11,,,TBD,,Per-board component quantity; footprint Capacitor_SMD:C_0402_1005Metric; exact part and assembly availability to confirm
+10uF,"C13,C14",2,,,TBD,,Per-board component quantity; footprint Capacitor_SMD:C_0603_1608Metric; exact part and assembly availability to confirm
+33pF,"C15,C16",2,,,TBD,,Per-board component quantity; footprint Capacitor_SMD:C_0402_1005Metric; exact part and assembly availability to confirm
+100nF,C18,1,,,TBD,,Per-board component quantity; footprint Capacitor_SMD:C_0402_1005Metric; exact part and assembly availability to confirm
+USB_C_Receptacle_USB2.0_14P,J1,1,,,TBD,,Per-board component quantity; footprint Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12; exact part and assembly availability to confirm
+Conn_01x20_Pin,"J2,J3",2,,,TBD,,Per-board component quantity; footprint Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical; exact part and assembly availability to confirm
+Conn_01x03_Pin,J4,1,,,TBD,,Per-board component quantity; footprint Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical; exact part and assembly availability to confirm
+5.1k,"R1,R2",2,,,TBD,,Per-board component quantity; footprint Resistor_SMD:R_0402_1005Metric; exact part and assembly availability to confirm
+27,"R3,R4",2,,,TBD,,Per-board component quantity; footprint Resistor_SMD:R_0402_1005Metric; exact part and assembly availability to confirm
+1K,"R5,R7",2,,,TBD,,Per-board component quantity; footprint Resistor_SMD:R_0402_1005Metric; exact part and assembly availability to confirm
+10K,R6,1,,,TBD,,Per-board component quantity; footprint Resistor_SMD:R_0402_1005Metric; exact part and assembly availability to confirm
+1,R8,1,,,TBD,,Per-board component quantity; footprint Resistor_SMD:R_0402_1005Metric; exact part and assembly availability to confirm
+4.7k,"R9,R10",2,,,TBD,,Per-board component quantity; footprint Resistor_SMD:R_0402_1005Metric; exact part and assembly availability to confirm
+SW_Push,SW1,1,,,TBD,,Per-board component quantity; footprint Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK; exact part and assembly availability to confirm
+RP2040,U1,1,,,TBD,,Per-board component quantity; footprint Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm; exact part and assembly availability to confirm
+MCP1700x-330xxTT,U2,1,,,TBD,,Per-board component quantity; footprint Package_TO_SOT_SMD:SOT-23; exact part and assembly availability to confirm
+W25Q128JVUXIQ,U3,1,,,TBD,,Per-board component quantity; footprint Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm; exact part and assembly availability to confirm
+INA219AxD,U4,1,,,TBD,,Per-board component quantity; footprint Package_SO:SOIC-8_3.9x4.9mm_P1.27mm; exact part and assembly availability to confirm
+12 MHz,Y1,1,,,TBD,,Per-board component quantity; footprint Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm; exact part and assembly availability to confirm
+Bare PCB fabrication (5 boards),,5,0.42,2.10,JLCPCB,https://jlcpcb.com/quote,"Preliminary calculator estimate 2026-12-23: 21.47x51.96mm, 2-layer FR4, 1.6mm green, 1oz; manual dimensions; excludes components, assembly, shipping and tax. Final price TBD after design and DFM review."
+PCB assembly and component sourcing,,,,,JLCPCB,https://jlcpcb.com/quote,"Not quoted. Half Life project previously listed $30 as an estimate, not a JLCPCB quote; confirm actual PCBA and component charges."
+Shipping and tax,,,,,JLCPCB,https://jlcpcb.com/quote,Not verified for India or a shipping address.
