@@ -1,0 +1,7 @@
+DRAFT - NOT FOR FABRICATION
+
+Generated from the latest saved PCB, 22 December 2026 at 13:37 IST. KiCad 10.0.6 DRC after copper refill found 10 unconnected items, 11 other errors and 76 warnings. Finish routing, resolve errors and regenerate Gerbers before manufacturing. The firmware has not been hardware-validated.
+
+The Gerber ZIP contains two copper layers, solder masks, silkscreens, Edge.Cuts and plated/non-plated drill files. The corresponding PCB source snapshot and DRC report are included.
+
+JLCPCB preliminary calculator estimate: $2.10 for five bare boards, 21.47 x 51.96 mm, two-layer FR-4, 1.6 mm, green, 1 oz copper, deburring enabled, manually entered dimensions. Excludes assembly, components, shipping, taxes and duties. No Gerber was submitted for manufacturer review. Assembly has not been quoted.
